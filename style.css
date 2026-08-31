@@ -1,0 +1,43 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    font-family:Verdana;
+}
+header{
+    position:fixed;
+    width: 100%;
+    top: 0px;
+    background-color:whitesmoke;
+    box-shadow: 2px 1px 4px silver;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px;  
+}
+header a{
+    text-decoration: none;
+    padding: 12px;
+    display: inline-block;
+}
+header a:hover{
+    background-color: silver;
+}
+.banner img{
+    width: 100%;
+}
+@media(max-width:550px) {}
+    header nav{
+        display: none;
+    }
+    .banner{
+        margin-top: 35px;
+    }
+.banner h4 {
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+    color: black;
+}
